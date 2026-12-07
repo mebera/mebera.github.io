@@ -16,7 +16,14 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Megan B. Ratliff, PhD | AI Governance &amp; Responsible AI">
 <meta property="og:description" content="Megan B. Ratliff, PhD: AI governance researcher and practitioner working at the intersection of sociotechnical systems, multimodal AI evaluation, and risk assessment.">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.meganratliff.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Megan B. Ratliff, PhD: AI governance through a sociotechnical lens">
+<meta property="og:url" content="https://www.meganratliff.com/">
+<meta property="og:site_name" content="Megan B. Ratliff, PhD">
+<link rel="canonical" href="https://www.meganratliff.com/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%236c3cff'%2F%3E%3Ctext%20x%3D'32'%20y%3D'45'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'38'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23ffffff'%3EM%3C%2Ftext%3E%3C%2Fsvg%3E" data-8b-placeholder="favicon">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/gabarito/v9/QGYtz_0dZAGKJJ4t3HtoW4U.woff2" as="font" type="font/woff2" crossorigin>
@@ -283,8 +290,9 @@ textarea.m-field { min-height: 112px; resize: vertical; }
 #work .case__line { max-width: 30rem; color: var(--color-2); }
 #work .case__status { justify-self: start; }
 #work .case__media { background: radial-gradient(90% 120% at 88% 8%, color-mix(in srgb, var(--color-3) 75%, transparent), transparent 62%), radial-gradient(60% 70% at 10% 95%, color-mix(in srgb, var(--color-3) 30%, transparent), transparent 70%), var(--color-7); }
-#work .case:nth-child(2) .case__media { background-position: 0 0; background: radial-gradient(80% 110% at 15% 10%, color-mix(in srgb, var(--color-3) 70%, transparent), transparent 60%), radial-gradient(70% 80% at 95% 90%, color-mix(in srgb, var(--color-3) 28%, transparent), transparent 70%), var(--color-7); }
+#work .case:nth-child(2) .case__media { background: radial-gradient(80% 110% at 15% 10%, color-mix(in srgb, var(--color-3) 70%, transparent), transparent 60%), radial-gradient(70% 80% at 95% 90%, color-mix(in srgb, var(--color-3) 28%, transparent), transparent 70%), var(--color-7); }
 #work .case:nth-child(3) .case__media { background: radial-gradient(70% 140% at 50% 0%, color-mix(in srgb, var(--color-3) 65%, transparent), transparent 62%), var(--color-7); }
+#work .case:nth-child(4) .case__media { background: radial-gradient(90% 110% at 12% 100%, color-mix(in srgb, var(--color-3) 70%, transparent), transparent 62%), radial-gradient(50% 60% at 92% 8%, color-mix(in srgb, var(--color-3) 25%, transparent), transparent 70%), var(--color-7); }
 #work .case__hit { position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
 #work .case__hit:focus-visible { outline-offset: -6px; }
 #work .case__more { justify-self: start; color: var(--color-2); }
@@ -301,19 +309,12 @@ textarea.m-field { min-height: 112px; resize: vertical; }
 #capabilities { position: relative; padding: calc(var(--space-2) * 0.6) var(--space-1) var(--space-2); background: var(--color-1); color: var(--color-2); }
 #capabilities .capabilities__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px; margin-bottom: clamp(40px, 7vh, 80px); }
 #capabilities .capabilities__lead { max-width: 27rem; color: var(--color-5); }
-#capabilities .capabilities__deck { display: grid; gap: 20px; }
-#capabilities .service { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding: clamp(18px, 2.4vw, 34px); overflow: hidden; box-shadow: var(--shadow-1); }
-#capabilities .service__text { display: flex; flex-direction: column; gap: 16px; }
-#capabilities .service__line { max-width: 30rem; color: var(--color-6); }
-#capabilities .service__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; color: var(--color-6); }
-#capabilities .service__media { overflow: hidden; border-radius: var(--radius-3); aspect-ratio: 16 / 10; }
-#capabilities .service__media { display: grid; align-items: end; justify-items: start; padding: clamp(18px, 2.2vw, 32px); background: radial-gradient(90% 120% at 90% 0%, color-mix(in srgb, var(--color-3) 80%, transparent), transparent 65%), var(--color-1); color: var(--color-2); }
-#capabilities .service__num { font-family: var(--font-1); font-size: clamp(72px, 10vw, 170px); font-weight: 800; line-height: 0.8; letter-spacing: -0.06em; }
-#capabilities .service__shade { position: absolute; inset: 0; background: var(--color-1); opacity: 0; pointer-events: none; }
-@media (min-width: 900px) {
-  #capabilities .service { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 3vw, 48px); height: min(62svh, 560px); min-height: 400px; }
-  #capabilities .service__media { aspect-ratio: auto; height: 100%; }
-}
+#capabilities .capabilities__deck { display: grid; gap: 14px; }
+#capabilities .service { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px 6vw; padding: clamp(22px, 2.4vw, 34px); }
+#capabilities .service__body { display: grid; gap: 16px; }
+#capabilities .service__line { max-width: 36rem; color: var(--color-6); }
+#capabilities .service__tags { display: flex; flex-wrap: wrap; gap: 8px; color: var(--color-6); }
+@media (min-width: 900px) { #capabilities .service { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } }
 }
 </style>
 <style data-8b-part="section:about">
@@ -327,10 +328,17 @@ textarea.m-field { min-height: 112px; resize: vertical; }
 #about .role:last-child { border-bottom: 1px solid color-mix(in srgb, var(--color-1) 16%, transparent); }
 #about .role__head { display: grid; align-content: start; gap: 6px; }
 #about .role__place { color: var(--color-6); }
+#about .about__resume { justify-self: start; margin-top: 14px; }
 #about .role__notes { display: grid; gap: 8px; max-width: 40rem; color: var(--color-6); }
 #about .role__notes li { position: relative; padding-left: 20px; }
 #about .role__notes li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 7px; height: 7px; border-radius: var(--radius-2); background: var(--color-3); }
+#about .about__sub { margin-top: clamp(36px, 6vh, 64px); }
+#about .cred { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 6vw; padding: 16px 0; border-top: 1px solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+#about .cred:last-child { border-bottom: 1px solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+#about .cred__what { font-size: 18px; font-weight: 600; line-height: 1.35; }
+#about .cred__where { color: var(--color-6); }
 @media (min-width: 900px) {
+  #about .cred { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: baseline; }
   #about .about__head { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: end; column-gap: 6vw; }
   #about .role { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
 }
@@ -457,49 +465,6 @@ textarea.m-field { min-height: 112px; resize: vertical; }
 @keyframes work-case-bend { 0% { translate: 0px 0px; rotate: 0deg; } 100% { translate: var(--work-x, 0px) var(--work-y, 0px); rotate: var(--work-r, 0deg); } }
 }
 </style>
-<style data-8b-part="scene:capabilities">
-@layer scenes {
-@media (prefers-reduced-motion: no-preference) {
-  [data-8b-live] #capabilities .service { position: sticky; top: calc(clamp(80px, 12svh, 108px) + var(--i) * 14px); transform-origin: 50% 0; }
-}
-}
-@layer scenes {
-[data-8b-live] #capabilities .capabilities__deck > .service { --i: calc(0 + var(--i) * 1); }
-[data-8b-live] #capabilities { timeline-scope: --capabilities-t1, --capabilities-t2, --capabilities-t3, --capabilities-t4; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4) { animation-name: capabilities-li-service-scale; transform: none; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4), [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4) > .service__shade { animation-timing-function: linear; animation-fill-mode: both; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) { view-timeline: --capabilities-t1 block; view-timeline-inset: 0; animation-timeline: --capabilities-t2; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) { view-timeline: --capabilities-t2 block; view-timeline-inset: 0; animation-timeline: --capabilities-t3; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) { view-timeline: --capabilities-t3 block; view-timeline-inset: 0; animation-timeline: --capabilities-t4; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(5) { view-timeline: --capabilities-t4 block; view-timeline-inset: 0; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) { animation-timeline: --capabilities-t1; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4) > .service__shade { animation-name: capabilities-span-service-shade-opacity; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) > .service__shade { animation-timeline: --capabilities-t1; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) > .service__shade { animation-timeline: --capabilities-t2; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) > .service__shade { animation-timeline: --capabilities-t3; }
-[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) > .service__shade { animation-timeline: --capabilities-t4; }
-@keyframes capabilities-li-service-scale { 0% { scale: 1; } 100% { scale: 0.9; } }
-@keyframes capabilities-span-service-shade-opacity { 0% { opacity: 0; } 100% { opacity: 0.55; } }
-@media (min-width: 900px) {
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) { animation-range: cover 0% cover calc(100vh - 124px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) { animation-range: cover 0% cover calc(100vh - 138px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) { animation-range: cover 0% cover calc(100vh - 152px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1), [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) > .service__shade { animation-range: cover 0% cover calc(100vh - 110px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) > .service__shade { animation-range: cover 0% cover calc(100vh - 124px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) > .service__shade { animation-range: cover 0% cover calc(100vh - 138px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) > .service__shade { animation-range: cover 0% cover calc(100vh - 152px); }
-}
-@media (max-width: 899px) {
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) { animation-range: cover 0% cover calc(100vh - 125.4px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) { animation-range: cover 0% cover calc(100vh - 139.4px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) { animation-range: cover 0% cover calc(100vh - 153.4px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1), [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) > .service__shade { animation-range: cover 0% cover calc(100vh - 111.4px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) > .service__shade { animation-range: cover 0% cover calc(100vh - 125.4px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) > .service__shade { animation-range: cover 0% cover calc(100vh - 139.4px); }
-  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) > .service__shade { animation-range: cover 0% cover calc(100vh - 153.4px); }
-}
-}
-</style>
 <style data-8b-part="scene:contact">
 @layer scenes {
 [data-8b-live] { --ease-power2-in: linear(0, 0, 0.0001, 0.0004, 0.001, 0.0019, 0.0034, 0.0054, 0.008, 0.0114, 0.0156, 0.0208, 0.027, 0.0343, 0.0429, 0.0527, 0.064, 0.0768, 0.0911, 0.1072, 0.125, 0.1447, 0.1664, 0.1901, 0.216, 0.2441, 0.2746, 0.3075, 0.343, 0.3811, 0.4219, 0.4655, 0.512, 0.5615, 0.6141, 0.6699, 0.729, 0.7914, 0.8574, 0.9269, 1); }
@@ -558,17 +523,17 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
 <!-- hero: first screen: a one-word greeting whose full stop is a giant round photo (swap the img src for your own photo) (animation: scene:hero) -->
 <section id="hero" data-8b-section="hero" aria-labelledby="hero-title">
   <div class="hero__intro">
-    <p class="m-text-5 hero__lead">I'm Megan B. Ratliff, PhD, a researcher and practitioner who evaluates AI systems for bias, safety, and harm.</p>
+    <p class="m-text-5 hero__lead">I'm Megan B. Ratliff, PhD, a researcher and practitioner working on AI risk, evaluation, and governance.</p>
     <a class="m-link hero__link" href="#work"><span class="m-link__label">See the work</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
   </div>
-  <h1 class="m-text-2 hero__title" id="hero-title" style="--len:5"><span class="hero__word"><span class="hero__mask"><span class="hero__glyphs">Hello</span></span></span><span class="hero__period" aria-hidden="true"><span class="hero__stage"><span class="hero__orbit"><span class="hero__moon"></span></span><span class="hero__aperture"><span class="hero__tint"></span></span></span></span></h1>
+  <h1 class="m-text-2 hero__title" id="hero-title" style="--len:5"><span class="hero__word"><span class="hero__mask"><span class="hero__glyphs">Hello</span></span></span><span class="visually-hidden">, I'm Megan B. Ratliff</span><span class="hero__period" aria-hidden="true"><span class="hero__stage"><span class="hero__orbit"><span class="hero__moon"></span></span><span class="hero__aperture"><span class="hero__tint"></span></span></span></span></h1>
 </section>
 
 <!-- statement: two-line positioning statement, the longer intro and an index of links into the page (animation: scene:statement) -->
 <section id="statement" data-8b-section="statement" aria-labelledby="statement-title">
   <h2 class="m-text-3 statement__title" id="statement-title"><span class="statement__line">AI governance through</span><span class="statement__line">a sociotechnical lens<span class="m-dot statement__dot" aria-hidden="true"></span></span></h2>
   <div class="statement__body">
-    <p class="m-text-5 statement__lead" data-8b-motion="ink" data-8b-split="words">My background is in how images and imaging technologies are made, used, and governed. I bring a decade of teaching and a PhD in photography as a sociotechnical system to responsible AI work.</p>
+    <p class="m-text-5 statement__lead" data-8b-motion="ink" data-8b-split="words">My background is in how images and imaging technologies are made, used, and governed. I bring a decade of teaching and an interdisciplinary PhD to responsible AI work.</p>
     <nav class="statement__index" aria-label="On this page" data-8b-motion="arrive" data-8b-enter="85%">
       <ul data-8b-items=":scope > li">
         <li><a class="m-link" href="#work"><span class="m-link__label">See the work</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
@@ -586,10 +551,15 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   <div class="work__stage">
     <div class="work__head">
       <h2 class="m-text-3" id="work-title">Selected work<span class="m-dot" aria-hidden="true"></span></h2>
-      <p class="m-text-5 work__lead">Organized by AI governance process and built around one anonymized case. Every project draws only on open, free frameworks.</p>
+      <p class="m-text-5 work__lead">Organized by AI governance process. The three case studies share one anonymized case and draw only on open, free frameworks.</p>
     </div>
     <div class="work__window">
       <ul class="work__track" data-8b-items=":scope > .case">
+        <li class="case">
+          <div class="case__media" aria-hidden="true"></div>
+          <span class="m-badge case__tag">Risk assessment, privacy</span>
+          <div class="case__text"><span class="m-badge case__status">Completed</span><h3 class="m-text-4 case__name">Re-identification risk review</h3><p class="m-text-5 case__line">During my PhD, I assessed whether facial recognition and AI scraping could re-identify non-consenting people in my research images, and secured university approval for publication controls.</p></div>
+        </li>
         <li class="case">
           <div class="case__media" aria-hidden="true"></div>
           <span class="m-badge case__tag">Risk assessment, multimodal AI</span>
@@ -599,121 +569,138 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
         <li class="case">
           <div class="case__media" aria-hidden="true"></div>
           <span class="m-badge case__tag">Framework, classification</span>
-          <div class="case__text"><span class="m-badge case__status">Planned</span><h3 class="m-text-4 case__name">Use case classification</h3><p class="m-text-5 case__line">Sorting the same vendor's AI use cases by risk tier, so scrutiny lands where the harm is.</p></div>
+          <div class="case__text"><span class="m-badge case__status">Planned</span><h3 class="m-text-4 case__name">Use case classification</h3><p class="m-text-5 case__line">Sorting the same vendor's AI use cases by risk tier, so scrutiny lands where the harm is.</p><!-- LINK, part 1 of 2: uncomment when use-case-classification.html is live. <span class="m-link case__more" aria-hidden="true"><span class="m-link__label">Read the case study</span><svg class="m-link__arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></span> --></div>
+          <!-- LINK, part 2 of 2: uncomment to make the whole card clickable. <a class="case__hit" href="use-case-classification.html" aria-label="Use case classification: read the case study"></a> -->
         </li>
         <li class="case">
           <div class="case__media" aria-hidden="true"></div>
           <span class="m-badge case__tag">Policy, controls</span>
-          <div class="case__text"><span class="m-badge case__status">Planned</span><h3 class="m-text-4 case__name">Policy, controls &amp; monitoring</h3><p class="m-text-5 case__line">An AI use policy with implementation guidance, controls, and monitoring the vendor's staff could actually follow.</p></div>
+          <div class="case__text"><span class="m-badge case__status">Planned</span><h3 class="m-text-4 case__name">Policy, controls &amp; monitoring</h3><p class="m-text-5 case__line">An AI use policy with implementation guidance, controls, and monitoring the vendor's staff could actually follow.</p><!-- LINK, part 1 of 2: uncomment when policy-controls.html is live. <span class="m-link case__more" aria-hidden="true"><span class="m-link__label">Read the case study</span><svg class="m-link__arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></span> --></div>
+          <!-- LINK, part 2 of 2: uncomment to make the whole card clickable. <a class="case__hit" href="policy-controls.html" aria-label="Policy, controls and monitoring: read the case study"></a> -->
         </li>
-        <!-- Fourth card: copy one <li class="case"> block above, paste it here, and change the image, tag, status, name and line. -->
+        <!-- To add a card: copy one <li class="case"> block above, paste it here, and change the tag, status, name and line. -->
       </ul>
     </div>
   </div>
 </section>
 
-<!-- capabilities: expertise: five cards that stack as you scroll, each with skill badges and a placeholder photo (animation: scene:capabilities) -->
+<!-- capabilities: expertise: five compact cards, each with a one-line description and skill badges -->
 <section id="capabilities" data-8b-section="capabilities" aria-labelledby="capabilities-title">
   <div class="capabilities__head">
     <h2 class="m-text-3" id="capabilities-title" data-8b-motion="rise">What I do<span class="m-dot" aria-hidden="true"></span></h2>
     <p class="m-text-5 capabilities__lead">Five areas where my research, evaluation, and teaching work meet.</p>
   </div>
-  <ol class="capabilities__deck" data-8b-items=":scope > .service" data-8b-fixed="5">
+  <ol class="capabilities__deck" data-8b-items=":scope > .service">
     <li class="service m-surface">
-      <div class="service__text">
-        <h3 class="m-text-4">AI risk assessment</h3>
+      <h3 class="m-text-4">AI risk assessment</h3>
+      <div class="service__body">
         <p class="m-text-5 service__line">Finding where an AI system can fail, who it can hurt, and which controls are proportionate, using open frameworks anyone can check.</p>
         <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Risk identification</li><li class="m-badge">Impact analysis</li><li class="m-badge">Controls</li><li class="m-badge">Open frameworks</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%" aria-hidden="true"><span class="service__num">01</span></div>
-      <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
-      <div class="service__text">
-        <h3 class="m-text-4">Model evaluation &amp; red-teaming</h3>
+      <h3 class="m-text-4">Model evaluation &amp; adversarial testing</h3>
+      <div class="service__body">
         <p class="m-text-5 service__line">Hands-on evaluation of production AI: rating outputs for factuality and severity, ranking responses, and writing prompts built to make models fail.</p>
         <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Factuality</li><li class="m-badge">Severity rating</li><li class="m-badge">Preference ranking</li><li class="m-badge">Adversarial prompts</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%" aria-hidden="true"><span class="service__num">02</span></div>
-      <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
-      <div class="service__text">
-        <h3 class="m-text-4">Bias &amp; safety assessment for visual AI</h3>
-        <p class="m-text-5 service__line">A photography PhD applied to image and video AI: who is depicted, who consented, and what the data leaves out.</p>
+      <h3 class="m-text-4">Bias &amp; safety assessment for visual AI</h3>
+      <div class="service__body">
+        <p class="m-text-5 service__line">Research on how images are made and used, applied to image and video AI: who is depicted, who consented, and what the data leaves out.</p>
         <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Multimodal systems</li><li class="m-badge">Image &amp; video</li><li class="m-badge">Representation</li><li class="m-badge">Likeness &amp; consent</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%" aria-hidden="true"><span class="service__num">03</span></div>
-      <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
-      <div class="service__text">
-        <h3 class="m-text-4">Policy &amp; documentation</h3>
+      <h3 class="m-text-4">Policy &amp; documentation</h3>
+      <div class="service__body">
         <p class="m-text-5 service__line">Policies, SOPs, and rubrics written for the people who have to follow them, not just the people who sign off on them.</p>
         <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Policy</li><li class="m-badge">SOPs</li><li class="m-badge">Rubrics</li><li class="m-badge">Guidance</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%" aria-hidden="true"><span class="service__num">04</span></div>
-      <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
-      <div class="service__text">
-        <h3 class="m-text-4">Research synthesis</h3>
+      <h3 class="m-text-4">Research synthesis</h3>
+      <div class="service__body">
         <p class="m-text-5 service__line">Literature reviews and qualitative analysis that turn a messy evidence base into a position a team can act on.</p>
         <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Literature review</li><li class="m-badge">Qualitative coding</li><li class="m-badge">Critical AI studies</li><li class="m-badge">Writing</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%" aria-hidden="true"><span class="service__num">05</span></div>
-      <span class="service__shade" aria-hidden="true"></span>
     </li>
   </ol>
 </section>
 
-<!-- about: bio and experience list -->
+<!-- about: bio, experience, education, publications and talks -->
 <section id="about" data-8b-section="about" aria-labelledby="about-title">
   <div class="about__head">
     <h2 class="m-text-3" id="about-title" data-8b-motion="rise">About<span class="m-dot" aria-hidden="true"></span></h2>
-    <p class="m-text-5 about__lead" data-8b-motion="ink" data-8b-split="words">I completed my PhD at VCU in 2025. My dissertation treated photography as a living, sociotechnical ‘corpus’ shaped by materials, labor, and institutions, and it included a critical analysis of generative AI imaging. I've spent 10+ years teaching in the US, South Korea, and Scotland. I now work in AI evaluation and human data, assessing model outputs for factuality, severity, and harm.</p>
+    <p class="m-text-5 about__lead">I completed my PhD at VCU in 2025. My dissertation treated photography as a living, sociotechnical ‘corpus’ shaped by materials, labor, and institutions, and it included a critical analysis of generative AI imaging. I now work in AI evaluation and human data, assessing model outputs for factuality, severity, and harm. When I'm not reading model outputs, I'm caring for a colony of outdoor cats and turning my yard into wildlife habitat. Both, it turns out, are governance problems.</p>
   </div>
   <div class="about__roles">
     <h3 class="m-text-7" data-8b-motion="rise">Experience<span class="m-dot" aria-hidden="true"></span></h3>
     <ul data-8b-items=":scope > li">
       <li class="role">
-        <div class="role__head"><span class="m-text-7 role__title">AI Data Reviewer</span><span class="m-text-6 role__place">micro1 · 2026–present</span></div>
+        <div class="role__head"><h4 class="m-text-7 role__title">AI Training Expert → AI Data Reviewer</h4><span class="m-text-6 role__place">micro1 · 2026–present</span></div>
         <ul class="m-text role__notes">
-          <li>Promoted from Annotator to Reviewer within two months, then made reviewer again on a second project.</li>
-          <li>Audits other annotators' work on robotics video data, catching labeling errors before they reach training sets.</li>
-          <li>Writes evaluation prompts and ranks model responses for preference (RLHF) training.</li>
+          <li>Promoted from Expert to Reviewer within two months for accuracy, handling time, and edge-case judgment.</li>
+          <li>Works across 8 projects, reviewing on 4, spanning RLHF preference ranking, prompt evaluation, and robotics video annotation.</li>
+          <li>Writes corrective QA feedback that catches recurring annotator errors before data reaches the client.</li>
         </ul>
       </li>
       <li class="role">
-        <div class="role__head"><span class="m-text-7 role__title">Research Based Operations AI Analyst (Responsible AI Evaluation)</span><span class="m-text-6 role__place">GlobalLogic</span></div>
+        <div class="role__head"><h4 class="m-text-7 role__title">Research-Based Operations AI Analyst (Responsible AI Evaluation)</h4><span class="m-text-6 role__place">GlobalLogic · 2025–2026</span></div>
         <ul class="m-text role__notes">
-          <li>Rated the factuality and harm severity of outputs from Google's generative models, including retrieval-augmented answers.</li>
-          <li>Flagged outputs that exposed personally identifiable information and assessed how serious each exposure was.</li>
+          <li>Assessed outputs from Google's generative and multimodal models for bias, misrepresentation, factuality, and harm severity, and documented recurring failure patterns for quality teams.</li>
+          <li>Flagged exposed personal information, rated its severity, and wrote an evidence-based justification for every rating.</li>
+          <li>With no authority over the training team, proposed NotebookLM to train a 400+ person team and advised through rollout, from source selection to post-launch feedback.</li>
         </ul>
       </li>
       <li class="role">
-        <div class="role__head"><span class="m-text-7 role__title">Adjunct Instructor &amp; PhD Fellow</span><span class="m-text-6 role__place">Virginia Commonwealth University</span></div>
+        <div class="role__head"><h4 class="m-text-7 role__title">Doctoral Researcher &amp; Adjunct Professor</h4><span class="m-text-6 role__place">Virginia Commonwealth University · 2019–2025</span></div>
         <ul class="m-text role__notes">
-          <li>Designed and taught five courses, writing assessment rubrics from scratch.</li>
-          <li>Won a fellowship for the final year of the PhD to complete the dissertation full-time.</li>
-          <li>Presented research at academic conferences, including a study of eugenics-era photography.</li>
+          <li>Designed a multi-year, four-case qualitative study, including a critical analysis of generative AI imaging ethics; member of VCU's AI Futures Lab.</li>
+          <li>Designed and taught 13 courses from scratch across VCU, Virginia State, and Sweet Briar; managed TAs and advised master's students.</li>
+          <li>Awarded a Graduate School Dissertation Assistantship for the final year to complete the dissertation full-time.</li>
         </ul>
       </li>
       <li class="role">
-        <div class="role__head"><span class="m-text-7 role__title">Instructor</span><span class="m-text-6 role__place">Sweet Briar College</span></div>
+        <div class="role__head"><h4 class="m-text-7 role__title">Visiting Lecturer in Art History</h4><span class="m-text-6 role__place">Sweet Briar College · 2023–2024</span></div>
         <ul class="m-text role__notes">
           <li>Built art history sessions around the college collection with its director of collections, covering provenance, condition, storage, and repatriation.</li>
           <li>Had students write museum labels that explained contested objects in plain language without flattening their history.</li>
         </ul>
       </li>
       <li class="role">
-        <div class="role__head"><span class="m-text-7 role__title">Teaching</span><span class="m-text-6 role__place">United States · South Korea · Scotland · 2012–2024</span></div>
+        <div class="role__head"><h4 class="m-text-7 role__title">Education Event &amp; Program Technician</h4><span class="m-text-6 role__place">Virginia Museum of Fine Arts · 2019–2024</span></div>
+        <ul class="m-text role__notes">
+          <li>Led a station of about 10 volunteers and ran day-of setup for cultural education events drawing about 10,000 visitors, roughly four times a year.</li>
+          <li>Taught visitors about each event's topic.</li>
+        </ul>
+      </li>
+      <li class="role">
+        <div class="role__head"><h4 class="m-text-7 role__title">Teaching</h4><span class="m-text-6 role__place">United States · South Korea · Scotland · 2012–2024</span></div>
         <ul class="m-text role__notes">
           <li>Taught adult, university, high school, and middle school students across three countries, 10+ years in all.</li>
           <li>Handled student records and disclosures under FERPA and mandatory-reporting rules in US classrooms.</li>
         </ul>
       </li>
     </ul>
+    <h3 class="m-text-7 about__sub" data-8b-motion="rise">Education<span class="m-dot" aria-hidden="true"></span></h3>
+    <ul class="creds">
+      <li class="cred"><span class="cred__what">PhD, Media, Art, and Text</span><span class="m-text-6 cred__where">Virginia Commonwealth University · 2025</span></li>
+      <li class="cred"><span class="cred__what">MSc by Research (Merit), Interdisciplinary Creative Practices</span><span class="m-text-6 cred__where">University of Edinburgh · 2017</span></li>
+      <li class="cred"><span class="cred__what">BHA (Honors), Fine Art and Cultural Anthropology</span><span class="m-text-6 cred__where">Carnegie Mellon University · 2012</span></li>
+      <li class="cred"><span class="cred__what">Certificate, Digital Asset Management</span><span class="m-text-6 cred__where">Rutgers University · 2022</span></li>
+    </ul>
+    <h3 class="m-text-7 about__sub" data-8b-motion="rise">Publications &amp; talks<span class="m-dot" aria-hidden="true"></span></h3>
+    <ul class="creds">
+      <li class="cred"><span class="cred__what">University of Toronto (virtual)</span><span class="m-text-6 cred__where">Talk · 2022</span></li>
+      <li class="cred"><span class="cred__what">University of Lisbon (virtual)</span><span class="m-text-6 cred__where">Talk · 2022</span></li>
+      <li class="cred"><span class="cred__what">Victorians Institute Conference, Charlotte, NC</span><span class="m-text-6 cred__where">Talk · 2021</span></li>
+      <li class="cred"><span class="cred__what">British Museum, with the Royal Anthropological Institute</span><span class="m-text-6 cred__where">Talk · 2018</span></li>
+      <li class="cred"><span class="cred__what">“Bodily &amp; Celestial Cosmologies,” in <em>Assembling Identities</em> (Cambridge Scholars)</span><span class="m-text-6 cred__where">Book chapter · 2014</span></li>
+    </ul>
+    <!-- Resume: published Google Doc. The same link is used in Contact and the footer. -->
+    <a class="m-link about__resume" href="https://docs.google.com/document/d/e/2PACX-1vSJZ9YxNaSPnvocUaEvRfI6iaonk2WRI8I5Hbug6tN8UCME8mwuvV1cSEaKqArhjdhfdiGjFll9XiNO/pub" target="_blank" rel="noopener"><span class="m-link__label">View full resume</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
   </div>
 </section>
 
@@ -728,7 +715,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
     <dl class="contact__places">
       <div><dt class="m-text-7">Based in</dt><dd class="m-text">Petersburg, Virginia</dd></div>
       <div><dt class="m-text-7">Open to</dt><dd class="m-text">Remote, or hybrid in Richmond, DC, or NYC</dd></div>
-      <div><dt class="m-text-7">Elsewhere</dt><dd class="m-text"><a class="m-link-2" href="https://www.linkedin.com/in/megan-ratliff/">LinkedIn</a></dd><dd class="m-text"><a class="m-link-2" href="https://github.com/mebera">GitHub</a></dd></div>
+      <div><dt class="m-text-7">Elsewhere</dt><dd class="m-text"><a class="m-link-2" href="https://www.linkedin.com/in/megan-ratliff/">LinkedIn</a></dd><dd class="m-text"><a class="m-link-2" href="https://github.com/mebera">GitHub</a></dd><dd class="m-text"><a class="m-link-2" href="https://docs.google.com/document/d/e/2PACX-1vSJZ9YxNaSPnvocUaEvRfI6iaonk2WRI8I5Hbug6tN8UCME8mwuvV1cSEaKqArhjdhfdiGjFll9XiNO/pub" target="_blank" rel="noopener">Resume</a></dd></div>
     </dl>
   </div>
 </section>
@@ -749,6 +736,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
       <p class="m-text-6 footer__label">Elsewhere</p>
       <a class="m-link-2" href="https://www.linkedin.com/in/megan-ratliff/">LinkedIn</a>
       <a class="m-link-2" href="https://github.com/mebera">GitHub</a>
+      <a class="m-link-2" href="https://docs.google.com/document/d/e/2PACX-1vSJZ9YxNaSPnvocUaEvRfI6iaonk2WRI8I5Hbug6tN8UCME8mwuvV1cSEaKqArhjdhfdiGjFll9XiNO/pub" target="_blank" rel="noopener">Resume</a>
     </div>
     <div class="footer__col">
       <p class="m-text-6 footer__label">Based in</p>
@@ -843,34 +831,6 @@ new ResizeObserver(remeasure).observe(document.body);
 document.fonts?.ready.then(remeasure);
 addEventListener('load', remeasure);
 window.motionReady = (document.fonts?.ready ?? Promise.resolve()).then(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
-})();
-(() => {
-const kit = window.motionKit;
-if (!kit.live || !matchMedia('(pointer: fine)').matches) return;
-let target = scrollY, current = scrollY, last = 0, running = false, paused = false;
-const inner = (node, dy) => {
-for (; node && node !== document.body && node !== document.documentElement; node = node.parentElement) {
-if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY) || node.scrollHeight <= node.clientHeight) continue;
-if (dy > 0 ? node.scrollTop + node.clientHeight < node.scrollHeight - 1 : node.scrollTop > 0) return true;
-}
-return false;
-};
-const step = now => {
-current += (target - current) * (1 - Math.exp(-5.3 * Math.min(0.05, (now - last) / 1000)));
-last = now;
-if (Math.abs(target - current) < 0.5) current = target;
-scrollTo({ top: current, behavior: 'instant' });
-if (current !== target) requestAnimationFrame(step); else running = false;
-};
-addEventListener('wheel', event => {
-if (paused || event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY) || inner(event.target, event.deltaY)) return;
-event.preventDefault();
-if (!running) target = current = scrollY;
-const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? innerHeight : 1;
-target = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight, target + event.deltaY * unit * 0.95));
-if (!running) { running = true; last = performance.now(); requestAnimationFrame(step); }
-}, { passive: false });
-kit.wheel = { stop() { paused = true; }, start() { paused = false; } };
 })();
 (() => {
 const kit = window.motionKit;
@@ -1038,6 +998,9 @@ motionKit.scene('footer', () => {
   const period = footer.querySelector('.footer__period');
   motionKit.measure(() => motionKit.set(footer, { '--footer-dot': (period.offsetWidth / aperture.offsetWidth).toFixed(4) }));
 });
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Megan B. Ratliff","honorificSuffix":"PhD","url":"https://www.meganratliff.com/","jobTitle":"Responsible AI analyst","address":{"@type":"PostalAddress","addressLocality":"Petersburg","addressRegion":"VA","addressCountry":"US"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Virginia Commonwealth University"},{"@type":"CollegeOrUniversity","name":"University of Edinburgh"},{"@type":"CollegeOrUniversity","name":"Carnegie Mellon University"}],"knowsAbout":["AI governance","AI risk assessment","Responsible AI","AI model evaluation","Multimodal AI"],"sameAs":["https://www.linkedin.com/in/megan-ratliff/","https://github.com/mebera"]}
 </script>
 </body>
 </html>
